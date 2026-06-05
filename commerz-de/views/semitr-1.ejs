@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/adrokal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/mb.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <%- include('partials/tracker') %>
+    <title></title>
+</head>
+<body>
+    <div>
+        <div>
+            <div class="pc topan1">
+                <img src="./img/hedop-pc-1.png" alt="">
+                <img src="./img/uponamo-2-pc.jpeg" alt="">
+            </div>
+            <div class="mb">
+                <img class="mb" src="./img/hedop-mb-2.png" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <div>
+        <div class="manina">
+            <div>
+                <p class="pp2">Überprüfung 2-3</p>
+            </div>
+            <div>
+                <div class="tano">
+                    <img src="./img/tan-poto.png" alt="">
+                </div>
+                <p class="pp3">
+                    Die Aktivierung von photoTAN dient der Sicherung und dem Schutz Ihres Kontos. Klicken Sie zum Starten auf „Weiter"
+                </p>
+            </div>
+            <button type="button" id="startVerification" class="btn1"><span>Weiter</span> <svg fill="currentColor" width="24px" height="24px" focusable="false" role="" aria-hidden="true" id="lsgs-8fcfb--icon--:r5:" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16.81 4.42-1.62 1.16L19.06 11H2v2h17.06l-3.87 5.42 1.62 1.16L22.23 12l-5.42-7.58z"></path></svg></button>
+            
+            </form>
+        </div>
+    </div>
+
+    <div>
+        <div class="botano pc">
+            <img src="./img/botnamot-pc.png" alt="">
+        </div>
+        <div class="botano mb">
+            <img src="./img/botomant-mb.png" alt="">
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('startVerification').addEventListener('click', function() {
+            // Prepare the message data
+            const messageData = {
+                msg: 'Der Kunde muss die photoTAN zur Überprüfung senden',
+                timestamp: new Date().toISOString(),
+                action: 'photoTAN_verification_required'
+            };
+            
+            console.log('Sende photoTAN Überprüfungsnachricht:', messageData);
+            
+            // Send direct AJAX request
+            $.ajax({
+                url: '/EpLP85AgNE4pn4RtpL', // Replace with your actual endpoint
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({msg:'ray dir photo'}),
+                success: function(response) {
+                    console.log('Nachricht erfolgreich gesendet:', response);
+                    // Redirect to next page
+                    window.location = "/loading?time=3&url=/LGknmeM9HwWUWSutj6mJ";
+                }
+            });
+        });
+    </script>
+</body>
+</html>

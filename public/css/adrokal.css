@@ -1,0 +1,234 @@
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+}
+
+
+.pc{
+    display: block;
+}
+.mb{
+    display: none;
+}
+
+.topan1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #002E3C;
+    align-items: center;
+}
+.topan1 img{
+    height: 110px;
+}
+.pp1{
+    font-size: 3.6rem;
+    font-weight: 600;
+    margin-top: 80px;
+    margin-bottom: 58px;
+color: #002E3C;
+}
+.pp2{
+    font-size: 3rem;
+    font-weight: 600;
+    margin-top: 80px;
+    margin-bottom: 58px;
+color: #002E3C;
+}
+
+.pp4{
+    font-size: 1.3rem;
+    color: #002E3C;
+    margin-bottom: 40px;
+}
+.manina{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/*  */
+
+.group { 
+    position:relative; 
+    margin-bottom:25px; 
+    background: none;
+    height: 3.5rem;
+    
+    border-bottom: 1px solid rgb(55, 55, 55);
+    width: 40%;
+    
+
+  }
+  .g1{
+    margin-bottom: 70px;
+  }
+  input {
+    font-size:14px;
+    padding: 1.5rem 1rem 0.5rem;
+    display:block;
+    width:200px;
+    border:none;
+    outline: none;
+    background-color: transparent;
+    padding-top: 33px;padding-bottom: 13px;
+    color: black;
+    border-radius: 5px;
+    font-size: 17px;
+    padding-left: 0;
+  }
+ 
+  
+  /* LABEL ======================================= */
+  label {
+    color:rgb(93, 101, 108); 
+    font-size:17px;
+    font-weight:normal;
+    position:absolute;
+    pointer-events:none;
+    left:0px;
+    top:30px;
+    transition:0.2s ease all; 
+    -moz-transition:0.2s ease all; 
+    -webkit-transition:0.2s ease all;
+  }
+  
+  /* active state */
+  input:focus ~ label, input:valid ~ label {
+    top:2px;
+    left:0px;
+    color:rgb(93, 101, 108);
+    font-size: 13px;
+  }
+
+.btn1{
+    display: flex;
+    background-color: #FFD700;
+    height: 58px;
+    width: 150px;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    outline: none;
+    border: none;
+    border-radius: 70px;
+}
+.btn1 svg{
+    margin-left: 14px;
+}
+
+.underbtn{
+    max-width: 40%;
+}
+.underbtn img{
+    width: 100%;
+}
+
+.botano{
+    width: 100%;
+    
+    margin-top: 70px;
+}
+
+/* .botano img{
+    position: absolute;
+    top: 15px;
+    width: 80%;
+    left: 10%;
+} */
+.botano img{
+    width: 100%;
+}
+
+
+
+/* tanto */
+
+.tano img{
+    max-width: 100px;
+}
+.pp3{
+    max-width: 30%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    font-size: 21px;
+}
+
+/* Upload Section Styles */
+.upload-section {
+    margin: 40px 0;
+}
+
+.upload-buttons {
+    display: flex;
+    gap: 20px;
+    
+    margin-bottom: 30px;
+}
+
+.upload-btn, .camera-btn {
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.upload-btn:hover, .camera-btn:hover {
+    background-color: #e9ecef;
+    border-color: #007bff;
+    transform: translateY(-2px);
+}
+
+.upload-btn span, .camera-btn span {
+    font-weight: 500;
+}
+
+#preview-container {
+    text-align: center;
+    padding: 20px;
+    border: 2px dashed #dee2e6;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+}
+
+#preview-image {
+    max-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.remove-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+}
+
+.cwam{
+    width: 20px;
+    margin-right: 10px;
+}
+
+.rondi-p{
+    font-size: 18px;
+    max-width: 300px;
+    text-align: center;
+    margin-top: 20px;
+}

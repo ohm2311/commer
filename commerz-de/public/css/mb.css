@@ -1,0 +1,158 @@
+@media screen and (max-width: 768px) {
+    .mb{
+        display: block;
+        width: 100%;
+    }
+    .pc{
+        display: none;
+    }
+    .pp1{
+        display: none;
+    }
+    .manina{
+    width:100%;
+   padding: 0 30px;
+}
+
+    .group { 
+    position:relative; 
+    margin-bottom:25px; 
+    background: none;
+    height: 3.5rem;
+    
+    border-bottom: 1px solid rgb(55, 55, 55);
+    width: 100%;
+    
+
+    }
+    label {
+    color:rgb(116, 126, 134); 
+    font-size:15px;
+    font-weight:normal;
+    position:absolute;
+    pointer-events:none;
+    left:0px;
+    top:28px;
+    transition:0.2s ease all; 
+    -moz-transition:0.2s ease all; 
+    -webkit-transition:0.2s ease all;
+  }
+  .g1{
+    margin-bottom: 60px;
+  }
+  /* active state */
+  input:focus ~ label, input:valid ~ label {
+    top:2px;
+    left:0px;
+    color:rgb(93, 101, 108);
+    font-size: 13px;
+  }
+
+    .btn1{
+        width: 100%;
+        height: 45px;
+        font-weight: 500;
+        font-size: 15px;
+    }
+    .underbtn{
+    max-width: 100%;
+}
+.pp2{
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-top: 80px;
+    margin-bottom: 58px;
+color: #002E3C;
+}
+    
+
+    /*  */
+    .tano img{
+    max-width: 80px;
+}
+.pp3{
+    max-width: 100%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    font-size: 21px;
+}
+.tano2{
+    width: 100%;
+    display: grid;
+    justify-content: center;
+}
+.tano2 img{
+    max-width: 150px;
+}
+/* Mobile Upload Section Styles */
+.upload-section {
+    margin: 30px 0;
+}
+
+.upload-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.upload-btn, .camera-btn {
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.upload-btn:hover, .camera-btn:hover {
+    background-color: #e9ecef;
+    border-color: #007bff;
+}
+
+.upload-btn span, .camera-btn span {
+    font-weight: 500;
+}
+
+#preview-container {
+    text-align: center;
+    padding: 15px;
+    border: 2px dashed #dee2e6;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+}
+
+#preview-image {
+    max-height: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.remove-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    width: auto;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+}
+    
+
+
+
+}
